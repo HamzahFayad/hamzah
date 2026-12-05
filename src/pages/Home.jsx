@@ -59,9 +59,9 @@ function Home() {
         <img src="/images/mnt.jpeg" alt="img" />
         <div className="scroller">
           <span>
-            Web & Software Dev
+            Creative Developer
             <br />
-            ML / Data
+            Data & ML
             <br />
             Generative Art
             <br />
@@ -73,7 +73,9 @@ function Home() {
 
       <section className="Grid-width-wide Main-content" id="work">
         <div className="Center bottom-space">
-          <p>I Create. For The Web. And With My Camera.</p>
+          <p>• Creative Technologist •</p>
+          <p>Crafting digital experiences & visual stories.</p>
+          {/* <p>I Create. For The Web. And With My Camera.</p> */}
           <p>I Develop. I Build. I Photograph. I Film.</p>
         </div>
         <div className="Projects top-space bottom-space">

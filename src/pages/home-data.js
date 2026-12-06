@@ -1,24 +1,24 @@
 export const private_projects = [
   {
     id: "0",
-    title: "The Planets",
-    img: "https://hamzahfayad.github.io/portfolio/img/projects/planets.png",
-    link: "https://hamzahfayad.github.io/planets-facts/",
-    topic: ["All Projects", "HTML/SCSS/JS"],
-  },
-  {
-    id: "1",
     title: "p5.js projects (Generative Art)",
     img: "https://hamzahfayad.github.io/p5.js/images/firework.png",
     link: "https://hamzahfayad.github.io/p5.js/",
     topic: ["All Projects", "p5.js"],
   },
   {
-    id: "2",
+    id: "1",
     title: "U5MR Simulation Tool (Master thesis)",
     img: "/images/u5mr.png",
     link: "https://childmortalityrate-simulation.streamlit.app/",
     topic: ["All Projects", "Machine Learning / Data"],
+  },
+  {
+    id: "2",
+    title: "The Planets",
+    img: "https://hamzahfayad.github.io/portfolio/img/projects/planets.png",
+    link: "https://hamzahfayad.github.io/planets-facts/",
+    topic: ["All Projects", "HTML/SCSS/JS"],
   },
   {
     id: "3",

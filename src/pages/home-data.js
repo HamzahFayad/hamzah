@@ -15,7 +15,7 @@ export const private_projects = [
   },
   {
     id: "2",
-    title: "What-if Simulation Tool (U5MR)",
+    title: "U5MR Simulation Tool (Master thesis)",
     img: "/images/u5mr.png",
     link: "https://childmortalityrate-simulation.streamlit.app/",
     topic: ["All Projects", "Machine Learning / Data"],

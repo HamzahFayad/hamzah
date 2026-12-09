@@ -31,7 +31,7 @@ export const private_projects = [
     id: "4",
     title: "Three.js natsu coffee corner (in progress)",
     img: "/images/natsu_coffee.png",
-    //link: "https://song-box.netlify.app/",
+    link: "https://hamzahfayad.github.io/threejs/natsu_corner/",
     topic: ["All Projects", "Three.js"],
   },
   {

@@ -411,66 +411,127 @@ svg,
   filter: brightness(0.65) saturate(80%);
   object-position: 100% 45%;
 }
+/* Intro-Block über den Projekten */
+.Center p {
+  margin: 0.25rem 0;
+  line-height: 1.5;
+}
 
+.Center p:first-child {
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+/* Grid-Container */
 .Projects-wrap {
   display: grid;
-  grid-gap: 2.5rem 1rem;
-  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.5rem 1.5rem;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  align-items: start;
 }
-.Projects-wrap img:hover {
-  box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 1px, rgba(0, 0, 0, 0.07) 0px 2px 2px,
-    rgba(0, 0, 0, 0.07) 0px 4px 4px, rgba(0, 0, 0, 0.07) 0px 8px 8px,
-    rgba(0, 0, 0, 0.07) 0px 16px 16px;
-  /*transform: translateY(-1vh);*/
+
+.Projects-wrap > a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
 }
-@media screen and (max-width: 1440px) {
-  .Projects-wrap {
-    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
-  }
+
+/* Projekt-Karte */
+.Project-item {
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
-.Projects-wrap .Project-preview {
-  border-radius: 0px;
+
+.Project-item:hover {
+  transform: translateY(-4px);
+  border-color: rgba(0, 0, 0, 0.16);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+.Project-thumb {
   width: 100%;
-  height: 260px;
-  background-color: var(--dark_main);
-  background: linear-gradient(
-    45deg,
-    var(--dark_main),
-    var(--light_main),
-    var(--main)
-  );
-  background-size: 400% 400%;
-  animation: gradient 2s ease infinite;
-}
-.Projects-wrap .Project-item img {
-  border-radius: 0px;
-  width: 350px;
-  min-width: 380px;
-  /*max-width: 350px;*/
-  cursor: pointer;
-  height: 260px;
-}
-@media screen and (max-width: 599px) {
-  .Projects-wrap .Project-item img,
-  .Projects-wrap .Project-preview {
-    width: 100%;
-    min-width: 100%;
-  }
-}
-@media screen and (min-width: 1600px) {
-  .Projects-wrap .Project-item img,
-  .Projects-wrap .Project-preview {
-    width: 100%;
-  }
+  aspect-ratio: 16 / 10;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: rgba(0, 0, 0, 0.04);
 }
 
-.Projects-wrap .Project-item.full-height img {
+.Project-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 12px;
+  transition: transform 0.35s ease;
+}
+
+.Project-item:hover img {
+  transform: scale(1.03);
+}
+
+.Project-item.full-height .Project-thumb {
+  aspect-ratio: auto;
+}
+
+.Project-item.full-height img {
   height: auto;
-  min-width: 100%;
 }
 
-.Projects-wrap .project-title {
-  margin-top: 0.5rem;
+/* Titel & optionaler Subtext */
+.project-title {
+  margin: 0.85rem 0.25rem 0.2rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.project-subtitle {
+  margin: 0 0.25rem 0.35rem;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  opacity: 0.72;
+}
+
+/* Loading-Skeleton */
+.Projects-wrap .Project-preview {
+  border-radius: 18px;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  min-height: 240px;
+  background: linear-gradient(
+    110deg,
+    var(--dark_main, #e5e7eb) 8%,
+    var(--light_main, #f3f4f6) 18%,
+    var(--main, #e5e7eb) 33%
+  );
+  background-size: 200% 100%;
+  animation: gradient 1.8s ease infinite;
+}
+
+/* "SHOW MORE"-Button */
+.Projects > button {
+  margin-top: 1.5rem;
+  padding: 0.65rem 1.35rem;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.16);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.Projects > button:hover {
+  background: rgba(0, 0, 0, 0.04);
+  transform: translateY(-1px);
 }
 
 .Filter {
@@ -478,17 +539,21 @@ svg,
   flex-flow: row wrap;
   justify-content: flex-start;
   align-items: center;
+  margin-top: 1rem;
 }
 .Filter > div {
-  margin-right: 1rem;
-  margin-top: 1rem;
+  margin-right: 0.5rem;
+  margin-top: 0.5rem;
   border: 2px solid var(--dark_main);
-  border-radius: 2px;
+  border-radius: 30px;
+  text-align: center;
+  min-width: 80px;
   cursor: pointer;
   transition: all 250ms ease-in-out;
 }
 .Filter > div > p {
-  padding: 0.75rem;
+  padding: 0.5rem;
+  font-size: 0.8rem;
 }
 .Filter > div:hover {
   background-color: var(--dark_main);

@@ -90,9 +90,9 @@ function Home() {
           >
             {!loaded && (
               <>
-                <div className="Project-item Project-preview"></div>
-                <div className="Project-item Project-preview"></div>
-                <div className="Project-item Project-preview"></div>
+                <div className="Project-preview"></div>
+                <div className="Project-preview"></div>
+                <div className="Project-preview"></div>
               </>
             )}
             {loaded &&
@@ -110,11 +110,10 @@ function Home() {
                         "Project-item " + (data.fullSize ? data.fullSize : "")
                       }
                     >
-                      <img src={data.img} alt={"project-image-" + data.id} />
-                      <p className="project-title">
-                        {data.title}{" "}
-                        {/*- {data.topic.join(" - ").split("All Projects -")}*/}
-                      </p>
+                      <div className="Project-thumb">
+                        <img src={data.img} alt={"project-image-" + data.id} />
+                      </div>
+                      <p className="project-title">{data.title}</p>
                     </div>
                   </a>
                 );
@@ -135,9 +134,7 @@ function Home() {
             return (
               <div className="ux_section" key={data.id ?? index}>
                 <div className="left_ux">
-                  <h2 className="Text-color">
-                    {data.title}
-                  </h2>
+                  <h2 className="Text-color">{data.title}</h2>
                   <code>{data.subtitle}</code>
                   <br />
                   <br />
@@ -147,7 +144,16 @@ function Home() {
                   <p style={{ whiteSpace: "pre-line" }}>{data.reasons}</p>
                   <h3 className="Subheadline2">Key Focus</h3>
                   <p style={{ whiteSpace: "pre-line" }}>{data.challenges}</p>
-                  {data.link && (<a rel="noreferrer" target="_blank" href={data.link} className="left_ux_link">→ Visit</a>)}
+                  {data.link && (
+                    <a
+                      rel="noreferrer"
+                      target="_blank"
+                      href={data.link}
+                      className="left_ux_link"
+                    >
+                      → Visit
+                    </a>
+                  )}
                 </div>
                 <div className="right_ux">
                   {data.images.map((img, i) => (

@@ -2,6 +2,9 @@ export const private_projects = [
   {
     id: "0",
     title: "p5.js projects (Generative Art)",
+    subtitle: "Interactive particle simulation & generative canvas art",
+    badges: ["p5.js", "Creative Coding", "Canvas"],
+    ctaLabel: "Explore Demo",
     img: "https://hamzahfayad.github.io/p5.js/images/firework.png",
     link: "https://hamzahfayad.github.io/p5.js/",
     topic: ["All Projects", "p5.js"],

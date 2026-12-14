@@ -15,8 +15,6 @@ function App() {
   const handleTheme = () => {
     if (theme === "blue") {
       setTheme("green");
-    } else if (theme === "green") {
-      setTheme("pink");
     } else {
       setTheme("blue");
     }

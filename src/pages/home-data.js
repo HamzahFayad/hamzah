@@ -32,7 +32,7 @@ export const private_projects = [
   },
   {
     id: "4",
-    title: "Three.js natsu coffee corner (in progress)",
+    title: "Three.js natsu coffee corner",
     img: "/images/natsu_coffee.png",
     link: "https://hamzahfayad.github.io/threejs/natsu_corner/",
     topic: ["All Projects", "Three.js"],

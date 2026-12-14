@@ -10,7 +10,7 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 
 function App() {
-  const [theme, setTheme] = useState("blue");
+  const [theme, setTheme] = useState("green");
 
   const handleTheme = () => {
     if (theme === "blue") {

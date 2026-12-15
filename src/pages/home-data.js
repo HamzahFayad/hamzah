@@ -48,7 +48,7 @@ export const private_projects = [
     id: "6",
     title: "retro-style Song Box v1.2 (prototype)",
     img: "/images/songbox.png",
-    link: "https://song-box.netlify.app/",
+    //link: "https://song-box.netlify.app/",
     topic: ["All Projects", "React"],
   },
   {
@@ -104,7 +104,7 @@ export const private_projects = [
     id: "14",
     title: "musAic - shuffle sounds",
     img: "/images/musaic.png",
-    link: "https://musaic-shuffle.netlify.app/",
+    //link: "https://musaic-shuffle.netlify.app/",
     topic: ["All Projects", "React"],
   },
   {
